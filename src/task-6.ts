@@ -5,7 +5,7 @@ function loadFromStorage<T>(key:string, defaultValue:T):T {
 
 const theme = loadFromStorage("theme", "light");
 const volume = loadFromStorage("volume", 50);
-const favorites:String[] = loadFromStorage("favorites", []);
+const favorites:string[] = loadFromStorage("favorites", []);
 
 favorites.push("Phone");
 
